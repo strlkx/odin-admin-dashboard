@@ -1,55 +1,64 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
   <title>Admin Dashboard</title>
 </head>
+
 <body>
   <div class="container">
     <div class="sidebar">
 
       <div class="logo-container">
-        <img src="#" alt="#" class="logo-img">
-        <p class="logo-text">Dashboard</p>
+        <img src="assets/img/view-dashboard.png" alt="Dashboard icon" id="logo-img">
+        <h1 class="logo-text">Dashboard</h1>
       </div>
 
       <nav>
         <ul>
           <li>
-            <img src="#" alt="Home item icon" class="nav-item-icon">
+            <img src="assets/img/home.png" alt="Home item icon" class="nav-item-icon">
             <p class="nav-item-text">Home</p>
           </li>
           <li>
-            <img src="#" alt="Profile item icon" class="nav-item-icon">
+            <img src="assets/img/profile-settings-icon.png" alt="Profile item icon" class="nav-item-icon">
             <p class="nav-item-text">Profile</p>
           </li>
           <li>
-            <img src="#" alt="Messages item icon" class="nav-item-icon">
+            <img src="assets/img/messages-icon.png" alt="Messages item icon" class="nav-item-icon">
             <p class="nav-item-text">Messages</p>
           </li>
           <li>
-            <img src="#" alt="History item icon" class="nav-item-icon">
+            <img src="assets/img/history-icon.png" alt="History item icon" class="nav-item-icon">
             <p class="nav-item-text">History</p>
           </li>
           <li>
-            <img src="#" alt="Tasks item icon" class="nav-item-icon">
+            <img src="assets/img/tasks-icon.png" alt="Tasks item icon" class="nav-item-icon">
             <p class="nav-item-text">Tasks</p>
           </li>
           <li>
-            <img src="#" alt="Communities item icon" class="nav-item-icon">
+            <img src="assets/img/communities-icon.png" alt="Communities item icon" class="nav-item-icon">
             <p class="nav-item-text">Communities</p>
           </li>
+        </ul>
+        <ul>
           <li>
-            <img src="#" alt="Settings item icon" class="nav-item-icon">
+            <img src="assets/img/settings-icon.png" alt="Settings item icon" class="nav-item-icon">
             <p class="nav-item-text">Settings</p>
           </li>
           <li>
-            <img src="#" alt="Support item icon" class="nav-item-icon">
+            <img src="assets/img/support-icon.png" alt="Support item icon" class="nav-item-icon">
             <p class="nav-item-text">Support</p>
           </li>
           <li>
-            <img src="#" alt="Privacy item icon" class="nav-item-icon">
+            <img src="assets/img/privacy-icon.png" alt="Privacy item icon" class="nav-item-icon">
             <p class="nav-item-text">Privacy</p>
           </li>
         </ul>
@@ -59,21 +68,21 @@
     <header>
       <div class="search-bar-container">
         <form action="#">
-          <button type="submit"><img src="#" alt="Search button icon"></button>
+          <button type="submit" id="search-icon"><img src="assets/img/magnify-icon.png" alt="Search button icon"></button>
           <input type="text" id="search-box">
         </form>
       </div>
 
       <div class="user-info">
-        <img src="#" alt="Notifications item icon" class="user-info-notification-icon">
-        <img src="#" alt="User profile picture" class="profile-pic">
-        <p class="user-name">Morgan Oakley</p>
+        <img src="assets/img/notification-icon.png" alt="Notifications item icon" class="user-info-notification-icon">
+        <img src="assets/img/tux.jpeg" alt="User profile picture" class="profile-pic" id="user-info-profile-pic">
+        <h3 class="user-name">Tux Penguin</h3>
       </div>
 
       <div class="user-welcome">
-        <img src="#" alt="User profile picture" class="profile-pic">
-        <p>Hi there</p>
-        <h3>Morgan Oakley (@morgan)</h3>
+        <img src="assets/img/tux.jpeg" alt="User profile picture" class="profile-pic" id="user-welcome-profile-pic">
+        <p>Hi there,</p>
+        <h3>Tux Penguin (@linuxbtw)</h3>
       </div>
 
       <div class="user-action-buttons">
@@ -83,120 +92,139 @@
           <li><button class="user-action-button">Share</button></li>
         </ul>
       </div>
+
     </header>
 
     <main>
       <div class="projects-container">
-        <h3>Your Projects</h3>
-        <article>
-          <h3 class="card-title">Super Cool Project</h3>
-          <p class="card-description">
-            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Beatae, dolores. Temporibus ut sit voluptatibus voluptas!
-          </p>
-          <div class="card-buttons">
-            <img src="#" alt="Favorite icon">
-            <img src="#" alt="Watch icon">
-            <img src="#" alt="Share icon">
-          </div>
-        </article>
-        <article>
-          <h3 class="card-title">Less Cool Project</h3>
-          <p class="card-description">
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae consequuntur a suscipit ea rerum porro autem, corrupti magni iusto eos tempora quaerat, quo eum, numquam blanditiis!
-          </p>
-          <div class="card-buttons">
-            <img src="#" alt="Favorite icon">
-            <img src="#" alt="Watch icon">
-            <img src="#" alt="Share icon">
-          </div>
-        </article>
-        <article>
-          <h3 class="card-title">Impossible App</h3>
-          <p class="card-description">
-            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Unde, ab. Dolor vero enim iste.
-          </p>
-          <div class="card-buttons">
-            <img src="#" alt="Favorite icon">
-            <img src="#" alt="Watch icon">
-            <img src="#" alt="Share icon">
-          </div>
-        </article>
-        <article>
-          <h3 class="card-title">Easy Peasy App</h3>
-          <p class="card-description">
-            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Mollitia sapiente rerum facere fuga voluptas temporibus reprehenderit commodi omnis natus, delectus explicabo laborum?
-          </p>
-          <div class="card-buttons">
-            <img src="#" alt="Favorite icon">
-            <img src="#" alt="Watch icon">
-            <img src="#" alt="Share icon">
-          </div>
-        </article>
-        <article>
-          <h3 class="card-title">Ad Blocker</h3>
-          <p class="card-description">
-            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Dolorem numquam nam repudiandae facilis expedita ex dolore labore blanditiis libero!
-          </p>
-          <div class="card-buttons">
-            <img src="#" alt="Favorite icon">
-            <img src="#" alt="Watch icon">
-            <img src="#" alt="Share icon">
-          </div>
-        </article>
-        <article>
-          <h3 class="card-title">Money Maker</h3>
-          <p class="card-description">
-            Lorem ipsum dolor sit amet consectetur, adipisicing elit. A, nihil vitae voluptates tempore hic fuga culpa accusamus officiis laudantium non tenetur repellendus iusto.
-          </p>
-          <div class="card-buttons">
-            <img src="#" alt="Favorite icon">
-            <img src="#" alt="Watch icon">
-            <img src="#" alt="Share icon">
-          </div>
+        <h3 class="board-title">Your Projects</h3>
+        <div class="project-grid">
+          <article>
+            <h3 class="card-title">Super Cool Project</h3>
+            <p class="card-description">
+              Lorem ipsum dolor, sit amet consectetur adipisicing elit. Beatae, dolores. Temporibus ut sit voluptatibus
+              voluptas!
+            </p>
+            <div class="card-buttons">
+              <img src="assets/img/star-plus-outline.png" alt="Favorite icon">
+              <img src="assets/img/eye-plus-outline.png" alt="Watch icon">
+              <img src="assets/img/source-fork.png" alt="Share icon">
+            </div>
+          </article>
+          <article>
+            <h3 class="card-title">Less Cool Project</h3>
+            <p class="card-description">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae consequuntur a suscipit ea rerum porro
+              autem, corrupti magni iusto eos tempora quaerat, quo eum, numquam blanditiis!
+            </p>
+            <div class="card-buttons">
+              <img src="assets/img/star-plus-outline.png" alt="Favorite icon">
+              <img src="assets/img/eye-plus-outline.png" alt="Watch icon">
+              <img src="assets/img/source-fork.png" alt="Share icon">
+            </div>
+          </article>
+          <article>
+            <h3 class="card-title">Impossible App</h3>
+            <p class="card-description">
+              Lorem ipsum dolor sit, amet consectetur adipisicing elit. Unde, ab. Dolor vero enim iste.
+            </p>
+            <div class="card-buttons">
+              <img src="assets/img/star-plus-outline.png" alt="Favorite icon">
+              <img src="assets/img/eye-plus-outline.png" alt="Watch icon">
+              <img src="assets/img/source-fork.png" alt="Share icon">
+            </div>
+          </article>
+          <article>
+            <h3 class="card-title">Easy Peasy App</h3>
+            <p class="card-description">
+              Lorem ipsum dolor sit amet, consectetur adipisicing elit. Mollitia sapiente rerum facere fuga voluptas
+              temporibus reprehenderit commodi omnis natus, delectus explicabo laborum?
+            </p>
+            <div class="card-buttons">
+              <img src="assets/img/star-plus-outline.png" alt="Favorite icon">
+              <img src="assets/img/eye-plus-outline.png" alt="Watch icon">
+              <img src="assets/img/source-fork.png" alt="Share icon">
+            </div>
+          </article>
+          <article>
+            <h3 class="card-title">Ad Blocker</h3>
+            <p class="card-description">
+              Lorem ipsum dolor sit, amet consectetur adipisicing elit. Dolorem numquam nam repudiandae facilis expedita
+              ex dolore labore blanditiis libero!
+            </p>
+            <div class="card-buttons">
+              <img src="assets/img/star-plus-outline.png" alt="Favorite icon">
+              <img src="assets/img/eye-plus-outline.png" alt="Watch icon">
+              <img src="assets/img/source-fork.png" alt="Share icon">
+            </div>
+          </article>
+          <article>
+            <h3 class="card-title">Money Maker</h3>
+            <p class="card-description">
+              Lorem ipsum dolor sit amet consectetur, adipisicing elit. A, nihil vitae voluptates tempore hic fuga culpa
+              accusamus officiis laudantium non tenetur repellendus iusto.
+            </p>
+            <div class="card-buttons">
+              <img src="assets/img/star-plus-outline.png" alt="Favorite icon">
+              <img src="assets/img/eye-plus-outline.png" alt="Watch icon">
+              <img src="assets/img/source-fork.png" alt="Share icon">
+            </div>
+        </div>
         </article>
       </div>
 
       <div class="right-container">
-        <h3>Announcements</h3>
+        <h3 class="board-title">Announcements</h3>
         <article>
-          <section>
+          <section class="announcement">
             <h3>Site Maintenance</h3>
-            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Distinctio vero incidunt dolor? Maiores, iste nemo!</p>
-          </section>
-          <section>
-            <h3>Site Maintenance</h3>
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus maxime dolores unde excepturi adipisci sit?</p>
-          </section>
-          <section>
-            <h3>Site Maintenance</h3>
-            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Nemo et aut asperiores est, exercitationem eum! Voluptatem dignissimos distinctio atque ad.</p>
-          </section>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Distinctio vero incidunt dolor? Maiores, iste
+              nemo!</p>
+          </section class="announcement">
+          <section class="announcement">
+            <h3>Community Share Day</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus maxime dolores unde excepturi adipisci
+              sit?</p>
+          </section class="announcement">
+          <section class="announcement">
+            <h3>Updated Privacy Policy</h3>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Nemo et aut asperiores est, exercitationem eum!
+              Voluptatem dignissimos distinctio atque ad.</p>
+          </section class="announcement">
         </article>
       </div>
 
 
       <div class="right-container">
-        <h3>Trending</h3>
+        <h3 class="board-title">Trending</h3>
         <article>
           <section class="trending-account">
-            <img src="#" alt="A profile picture" class="profile-pic">
-            <p class="trending-account-name">@tegan</p>
-            <p class="trending-account-project">World Peace Builder</p>
+            <img src="assets/img/debian-logo.jpg" alt="A profile picture" class="profile-pic trending-account-profile-pic">
+            <div class="trending-account-data">
+              <p class="trending-account-name">@debianproject</p>
+              <p class="trending-account-project">New Debian's Website</p>
+            </div>
           </section>
           <section class="trending-account">
-            <img src="#" alt="A profile picture" class="profile-pic">
-            <p class="trending-account-name">@morgan</p>
-            <p class="trending-account-project">Super Cool Project</p>
+            <img src="assets/img/js-logo.png" alt="A profile picture" class="profile-pic trending-account-profile-pic">
+            <div class="trending-account-data">
+              <p class="trending-account-name">@js_enjoyer</p>
+              <p class="trending-account-project">Super Cool Project</p>
+            </div>
           </section>
           <section class="trending-account">
-            <img src="#" alt="A profile picture" class="profile-pic">
-            <p class="trending-account-name">@kendall</p>
-            <p class="trending-account-project">Life Changing App</p>
+            <img src="assets/img/gigachad.jpg" alt="A profile picture" class="profile-pic trending-account-profile-pic">
+            <div class="trending-account-data">
+              <p class="trending-account-name">@gigachad182</p>
+              <p class="trending-account-project">Fullstack Chad App</p>
+            </div>
           </section>
           <section class="trending-account">
-            <img src="#" alt="A profile picture" class="profile-pic">
-            <p class="trending-account-name">@alex</p>
-            <p class="trending-account-project">No Traffic Maker</p>
+            <img src="assets/img/gordon.jpeg" alt="A profile picture" class="profile-pic trending-account-profile-pic">
+            <div class="trending-account-data">
+              <p class="trending-account-name">@gordon</p>
+              <p class="trending-account-project">Anti-mass Spectometer Tests</p>
+            </div>
           </section>
         </article>
       </div>
@@ -205,4 +233,5 @@
 
   </div>
 </body>
+
 </html>
